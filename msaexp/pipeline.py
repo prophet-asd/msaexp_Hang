@@ -1071,7 +1071,7 @@ class NirspecPipeline:
 
                 try:
                     dm = SlitModel(self.pipe[step][j].slits[i].instance)
-                    dm.write(slit_file, overwrite=True)
+                    dm.save(slit_file, overwrite=True)
                 except:
                     utils.log_exception(
                         utils.LOGFILE, traceback, verbose=verbose
